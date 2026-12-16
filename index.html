@@ -12,7 +12,7 @@
 <script src="gallery-data.js?v=11" defer></script>
 <script src="featured-gallery-data.js?v=1" defer></script>
 <script src="portfolio.js?v=11" defer></script>
-<link rel="stylesheet" href="featured.css?v=1">
+<link rel="stylesheet" href="featured.css?v=2">
 <link rel="preload" href="assets/fonts/portfolio-regular.woff" as="font" type="font/woff" crossorigin="anonymous"><link rel="stylesheet" href="refinement.css?v=10"><link rel="stylesheet" href="monochrome.css?v=10"><link rel="preload" href="assets/images/kudzai-dafana-portrait.webp" as="image"></head>
 <body>
 <a class="skip-link" href="#main">Skip to portfolio</a>
@@ -31,15 +31,85 @@
     <p class="project-disclosure">Self-directed portfolio concept · Assumed dimensions · Physical validation pending</p>
 
     <article class="module-case-study">
-      <div class="module-video-block">
-        <div class="module-video-stage">
-          <video controls playsinline preload="metadata" poster="assets/images/serviceable-module-assembly.webp" aria-label="Serviceable liquid-cooled module project walkthrough">
-            <source src="assets/videos/serviceable-module-walkthrough.mp4" type="video/mp4">
-            <track kind="captions" src="assets/videos/serviceable-module-walkthrough.vtt" srclang="en" label="English" default>
-          </video>
+      <section class="module-video-series" aria-labelledby="thermal-video-title">
+        <div class="module-video-intro">
+          <div><p class="project-label">Thermal-analysis sequence</p><h3 id="thermal-video-title">Concept → operating point → engineering review</h3></div>
+          <p>These silent 1080p clips are arranged in the same order used to communicate the study: first make the heat-transfer idea intuitive, then define the steady CFD case, and finally inspect the calculated fields and convergence evidence.</p>
         </div>
-        <div class="module-video-copy"><p class="project-label">Visual project walkthrough · 0:41</p><h3>Architecture, service sequence &amp; thermal path</h3><p>A concise record of the reviewed SolidWorks architecture, defined service sequence, connector-clearance study, and calculated thermal result frames.</p><a class="video-download" href="assets/videos/serviceable-module-walkthrough.mp4" download>Download walkthrough</a></div>
-      </div>
+
+        <ol class="module-video-sequence" aria-label="Thermal analysis video stages">
+          <li class="module-video-block">
+            <div class="module-video-stage">
+              <video controls playsinline preload="metadata" poster="assets/images/coolant-motion-poster.webp" aria-label="Concept animation of coolant collecting heat from the electronic device">
+                <source src="assets/videos/coolant-motion-concept.mp4" type="video/mp4">
+                Your browser does not support embedded video. <a href="assets/videos/coolant-motion-concept.mp4">Download the coolant-motion concept video</a>.
+              </video>
+            </div>
+            <div class="module-video-copy">
+              <p class="project-label">Stage 01 · Heat-transfer concept · 0:14</p>
+              <h3>Show how the coolant picks up heat</h3>
+              <p>Cool water enters the channel, crosses the heated device footprint, and leaves warmer. The blue-to-green-to-gold particles communicate progressive heat pickup, while the orange arrows show the intended heat path from the device into the cold plate.</p>
+              <p class="module-video-note"><strong>How to read it:</strong> this is an explanatory motion graphic—not a quantitative solver result. Its purpose is to make the thermal architecture understandable before presenting CFD data.</p>
+              <a class="video-download" href="assets/videos/coolant-motion-concept.mp4" download>Download Stage 01</a>
+            </div>
+          </li>
+
+          <li class="module-video-block module-video-block-reverse">
+            <div class="module-video-stage">
+              <video controls playsinline preload="metadata" poster="assets/images/solidworks-cfd-operating-point-poster.webp" aria-label="Labeled SolidWorks steady-state CFD operating point">
+                <source src="assets/videos/solidworks-cfd-operating-point.mp4" type="video/mp4">
+                Your browser does not support embedded video. <a href="assets/videos/solidworks-cfd-operating-point.mp4">Download the labeled CFD operating-point video</a>.
+              </video>
+            </div>
+            <div class="module-video-copy">
+              <p class="project-label">Stage 02 · Steady CFD case · 0:18</p>
+              <h3>Define the boundary conditions and operating point</h3>
+              <p>The SolidWorks result view ties the model to its assumptions: a 50 W chip load, water entering at 25.00 °C and 5.00 g/s, a 0.3 mm TIM with assumed conductivity of 3 W/(m·K), and an outlet static pressure of 101.325 kPa absolute.</p>
+              <dl class="module-video-metrics" aria-label="Calculated CFD results">
+                <div><dt>Chip maximum</dt><dd>41.94 °C</dd></div>
+                <div><dt>Outlet coolant</dt><dd>27.38 °C</dd></div>
+                <div><dt>Pressure drop</dt><dd>275.1 Pa</dd></div>
+                <div><dt>Heat carried</dt><dd>49.68 W</dd></div>
+              </dl>
+              <p class="module-video-note"><strong>How to read it:</strong> arrow color represents coolant speed; the chip/TIM color represents temperature. The camera moves, but the solution itself is steady state.</p>
+              <a class="video-download" href="assets/videos/solidworks-cfd-operating-point.mp4" download>Download Stage 02</a>
+            </div>
+          </li>
+
+          <li class="module-video-block module-video-block-results">
+            <div class="module-video-stage">
+              <video controls playsinline preload="metadata" poster="assets/images/solidworks-cfd-results-poster.webp" aria-label="Labeled review of SolidWorks CFD temperature, coolant flow, heat flux, and convergence results">
+                <source src="assets/videos/solidworks-cfd-results-review.mp4" type="video/mp4">
+                Your browser does not support embedded video. <a href="assets/videos/solidworks-cfd-results-review.mp4">Download the CFD results-review video</a>.
+              </video>
+            </div>
+            <div class="module-video-copy">
+              <p class="project-label">Stage 03 · Results review · 1:46</p>
+              <h3>Check temperature, flow, heat flux &amp; convergence</h3>
+              <p>The final clip moves from overall performance to local behavior and then to numerical checks. It shows where the temperature peaks, how velocity changes through the turns, how heat crosses the chip–TIM–cold-plate stack, and whether the solution stabilizes.</p>
+              <ol class="module-result-timeline" aria-label="Results video timeline">
+                <li><span>0:00</span><div><strong>Solid temperature</strong><p>Locate the 41.94 °C chip maximum and compare it with the cooler aluminum plate.</p></div></li>
+                <li><span>0:14</span><div><strong>Coolant flow</strong><p>Follow the 0–0.5 m/s velocity vectors and the 275.1 Pa full-domain pressure drop.</p></div></li>
+                <li><span>0:40</span><div><strong>Channel mid-plane</strong><p>Read the calculated temperature field from the 25.00 °C inlet to the 27.38 °C outlet.</p></div></li>
+                <li><span>1:00</span><div><strong>Heat-flux section</strong><p>Trace conduction through the chip and TIM, then convection into the water channel.</p></div></li>
+                <li><span>1:10</span><div><strong>Convergence</strong><p>Confirm that chip temperature, outlet temperature, and coolant enthalpy gain level off as the solver iterates.</p></div></li>
+              </ol>
+              <p class="module-video-note"><strong>Engineering interpretation:</strong> the coolant removes 49.68 W of the 50 W input in this calculated case, a 0.64% energy difference. These values support the concept but still require physical correlation, leak testing, and boundary-condition review.</p>
+              <a class="video-download" href="assets/videos/solidworks-cfd-results-review.mp4" download>Download Stage 03</a>
+            </div>
+          </li>
+        </ol>
+
+        <details class="module-overview-video"><summary>View the 41-second complete project overview</summary><div class="module-video-block">
+          <div class="module-video-stage">
+            <video controls playsinline preload="metadata" poster="assets/images/serviceable-module-assembly.webp" aria-label="Serviceable liquid-cooled module complete project overview">
+              <source src="assets/videos/serviceable-module-walkthrough.mp4" type="video/mp4">
+              <track kind="captions" src="assets/videos/serviceable-module-walkthrough.vtt" srclang="en" label="English" default>
+            </video>
+          </div>
+          <div class="module-video-copy"><p class="project-label">Complete project overview · 0:41</p><h3>Architecture, service sequence &amp; thermal path</h3><p>A concise record of the SolidWorks architecture, defined service sequence, connector-clearance study, and calculated thermal result frames.</p><a class="video-download" href="assets/videos/serviceable-module-walkthrough.mp4" download>Download overview</a></div>
+        </div></details>
+      </section>
 
       <div class="module-overview">
         <div class="project-copy">

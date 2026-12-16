@@ -9,13 +9,16 @@ This package adds the **Serviceable Liquid-Cooled Connectivity Module** as the f
 3. Copy every extracted file and folder into the repository root and allow Windows to replace matching files.
 4. Do **not** delete or replace the hidden `.git` folder.
 5. Return to GitHub Desktop. Confirm the changed and new files.
-6. Use the summary `Add liquid-cooled module case study`, commit to `main`, and click **Push origin**.
+6. Use the summary `Add staged CFD videos and explanations`, commit to `main`, and click **Push origin**.
 7. After GitHub Pages finishes deploying, refresh `https://kelvindafana-beep.github.io/` with `Ctrl+F5`.
 
 ## What was added
 
 - A featured, image-led SolidWorks systems case study
-- A 41-second 1080p visual walkthrough
+- A three-stage 1080p thermal-analysis video sequence placed at the top of the case study
+- Stage-by-stage text explaining the heat-transfer concept, CFD boundary conditions, calculated results, and convergence evidence
+- Reported values for the reviewed case: 41.94 °C chip maximum, 27.38 °C outlet coolant, 275.1 Pa pressure drop, and 49.68 W carried by the coolant
+- The original 41-second complete project overview, retained in an expandable section
 - Native assembly, exploded view, model-linked drawings, BOM, and tolerance-stack evidence
 - Numbered component labels on the complete assembly, coolant-flow result, and temperature/heat-flux result
 - Calculated coolant-vector and temperature/heat-flux visuals
@@ -24,4 +27,4 @@ This package adds the **Serviceable Liquid-Cooled Connectivity Module** as the f
 - Desktop and mobile responsive styling
 - Full-resolution images in the existing image viewer
 
-The walkthrough is compiled from the reviewed project frames available through the shared Codex task. The original longer narrated MP4 files remain in the local Codex project folder on the Windows computer.
+All four embedded clips are silent and include on-screen engineering labels or adjacent explanatory text. The CFD values are calculated results for the documented assumed case, not physical test data.
