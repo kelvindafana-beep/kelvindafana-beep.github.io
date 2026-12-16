@@ -9,7 +9,7 @@ This package adds the **Serviceable Liquid-Cooled Connectivity Module** as the f
 3. Copy every extracted file and folder into the repository root and allow Windows to replace matching files.
 4. Do **not** delete or replace the hidden `.git` folder.
 5. Return to GitHub Desktop. Confirm the changed and new files.
-6. Use the summary `Add staged CFD videos and explanations`, commit to `main`, and click **Push origin**.
+6. Use the summary `Replace GD&T poster with interactive CAD annotations`, commit to `main`, and click **Push origin**.
 7. After GitHub Pages finishes deploying, refresh `https://kelvindafana-beep.github.io/` with `Ctrl+F5`.
 
 ## What was added
@@ -19,6 +19,11 @@ This package adds the **Serviceable Liquid-Cooled Connectivity Module** as the f
 - Stage-by-stage text explaining the heat-transfer concept, CFD boundary conditions, calculated results, and convergence evidence
 - Reported values for the reviewed case: 41.94 °C chip maximum, 27.38 °C outlet coolant, 275.1 Pa pressure drop, and 49.68 W carried by the coolant
 - The original 41-second complete project overview, retained in an expandable section
+- The unchanged SolidWorks assembly with browser-native datum A, B, and C annotations
+- Interactive hover/tap explanations for the primary support plane, side guide rail, and front stop face
+- HTML/CSS feature-control frames for mounting-pattern position, cold-plate interface flatness, and service-surface profile
+- A webpage-rendered tolerance equation tied to the existing 1.440 mm worst-case connector-clearance result
+- The earlier poster-style GD&T graphic removed from the update
 - Native assembly, exploded view, model-linked drawings, BOM, and tolerance-stack evidence
 - Numbered component labels on the complete assembly, coolant-flow result, and temperature/heat-flux result
 - Calculated coolant-vector and temperature/heat-flux visuals

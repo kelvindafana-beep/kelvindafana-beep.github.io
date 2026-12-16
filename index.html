@@ -10,9 +10,9 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="styles.css?v=11">
 <script src="gallery-data.js?v=11" defer></script>
-<script src="featured-gallery-data.js?v=1" defer></script>
+<script src="featured-gallery-data.js?v=3" defer></script>
 <script src="portfolio.js?v=11" defer></script>
-<link rel="stylesheet" href="featured.css?v=2">
+<link rel="stylesheet" href="featured.css?v=4">
 <link rel="preload" href="assets/fonts/portfolio-regular.woff" as="font" type="font/woff" crossorigin="anonymous"><link rel="stylesheet" href="refinement.css?v=10"><link rel="stylesheet" href="monochrome.css?v=10"><link rel="preload" href="assets/images/kudzai-dafana-portrait.webp" as="image"></head>
 <body>
 <a class="skip-link" href="#main">Skip to portfolio</a>
@@ -141,6 +141,60 @@
           <figure class="image-figure"><button class="image-open" type="button" data-image="serviceable-module-heat-path" aria-label="Enlarge: Chip-to-coolant heat path"><img src="assets/images/serviceable-module-heat-path.webp" width="1920" height="1080" alt="Diagram showing heat conduction through the chip, TIM and cold plate into moving coolant" loading="lazy" decoding="async"><span class="enlarge-label">Inspect image</span></button><figcaption><span class="image-kind">Thermal-path explanation</span>Conduction through solids and convection to the liquid are separated clearly.</figcaption></figure>
         </li>
       </ol>
+
+      <section class="module-gdt" aria-labelledby="module-gdt-title">
+        <div class="module-gdt-heading">
+          <div><p class="project-label">Interactive interface review</p><h3 id="module-gdt-title">Function-based GD&amp;T on the actual CAD assembly</h3></div>
+          <p>The datum markers and feature-control frames below are live webpage annotations placed over the SolidWorks model—not a separate presentation graphic. They connect each proposed control to the physical interface it protects.</p>
+        </div>
+
+        <div class="gdt-interface">
+          <figure class="gdt-cad-figure">
+            <div class="gdt-cad-stage">
+              <img src="assets/images/serviceable-module-assembly.webp" width="1359" height="1000" alt="SolidWorks assembly of the serviceable liquid-cooled module with interactive datum annotations" loading="lazy" decoding="async">
+              <span class="gdt-view-label">Actual SolidWorks assembly</span>
+              <span class="gdt-view-help">Hover or tap A, B and C</span>
+              <button class="gdt-hotspot gdt-hotspot-a" type="button" aria-label="Datum A: primary support plane"><span class="gdt-datum-letter">A</span><span class="gdt-tooltip"><strong>Primary support plane</strong>Establishes module height and controls pitch and roll.</span></button>
+              <button class="gdt-hotspot gdt-hotspot-b" type="button" aria-label="Datum B: side guide rail"><span class="gdt-datum-letter">B</span><span class="gdt-tooltip"><strong>Side guide rail</strong>Controls lateral location toward the chassis openings.</span></button>
+              <button class="gdt-hotspot gdt-hotspot-c" type="button" aria-label="Datum C: front stop face"><span class="gdt-datum-letter">C</span><span class="gdt-tooltip"><strong>Front stop face</strong>Controls connector insertion depth and front-face alignment.</span></button>
+            </div>
+            <figcaption><span class="image-kind">Native SolidWorks model · web annotations</span>Datum markers are positioned in the webpage so the original CAD image remains unchanged. <a href="assets/originals/serviceable-module-assembly.png" target="_blank" rel="noopener">Open original CAD image</a>.</figcaption>
+          </figure>
+
+          <div class="gdt-control-panel">
+            <div class="gdt-control-heading"><p class="stage-label">Proposed controls</p><h4>What each control protects</h4><span>Assumed portfolio allocations</span></div>
+            <article class="gdt-control-row">
+              <div class="gdt-control-name"><span>Mounting pattern</span><strong>Position</strong></div>
+              <div class="gdt-fcf" aria-label="Position diameter 0.20 relative to datums A, B and C"><span class="gdt-symbol" aria-hidden="true">⌖</span><span>⌀0.20</span><span>A</span><span>B</span><span>C</span></div>
+              <p>Locates the standoff and mounting-hole axes from the same references that locate the module during assembly.</p>
+            </article>
+            <article class="gdt-control-row">
+              <div class="gdt-control-name"><span>Cold-plate TIM face</span><strong>Flatness</strong></div>
+              <div class="gdt-fcf gdt-fcf-short" aria-label="Flatness 0.10"><span class="gdt-symbol" aria-hidden="true">⏥</span><span>0.10</span></div>
+              <p>Limits local form variation at the thermal interface to support more uniform TIM contact. Flatness does not reference a datum.</p>
+            </article>
+            <article class="gdt-control-row">
+              <div class="gdt-control-name"><span>Service-facing surfaces</span><strong>Surface profile</strong></div>
+              <div class="gdt-fcf" aria-label="Surface profile 0.50 relative to datums A, B and C"><span class="gdt-symbol" aria-hidden="true">⌓</span><span>0.50</span><span>A</span><span>B</span><span>C</span></div>
+              <p>Controls the manufactured carrier surfaces used to derive the service keep-out after the assembly is located from A, B and C.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="gdt-stack-web" aria-label="Worst-case connector-clearance calculation">
+          <div class="gdt-stack-heading"><p class="stage-label">Worst-case connector stack</p><h4>The revised opening preserves assembly clearance</h4><p>The equation uses the values already documented in the tolerance worksheet.</p></div>
+          <div class="gdt-equation">
+            <div><span>Size-only half-gap</span><strong>2.825<small> mm</small></strong></div>
+            <b aria-hidden="true">−</b>
+            <div><span>Center-offset budget</span><strong>1.385<small> mm</small></strong></div>
+            <b aria-hidden="true">=</b>
+            <div class="gdt-equation-result"><span>Minimum near-side clearance</span><strong>1.440<small> mm</small></strong><em>Passes 1.000 mm target</em></div>
+          </div>
+          <div class="gdt-stack-note"><span>Original 22 mm opening</span><strong>−0.560 mm — interference</strong><span>Revised 26 mm opening</span><strong>1.440 mm — can assemble</strong></div>
+        </div>
+
+        <p class="scope-note module-gdt-note">The datum hierarchy is function-based; the numerical feature-control values remain proposed portfolio allocations. Final release would require connector-float confirmation, supplier capability data, basic-dimension definition, an inspection plan, and review of the appropriate RFS/MMC strategy.</p>
+      </section>
 
       <section class="module-proof" aria-labelledby="module-proof-title">
         <div class="module-proof-copy"><p class="project-label">Engineering evidence</p><h3 id="module-proof-title">Tolerance stack and calculated thermal field</h3><p>The tolerance worksheet checks the critical lateral service envelope. The thermal case was run at two converged mesh levels in the project record; the displayed section uses a 0.3 mm TIM with assumed conductivity of 3 W/(m·K).</p><p class="scope-note">The temperature scale shown spans 25.0–41.9 °C for the documented assumed case. These are computational results—not physical test data—and require design review, leak testing, connector validation, and experimental correlation before release.</p></div>
