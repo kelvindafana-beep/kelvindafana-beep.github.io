@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00.000 --> 00:04.800
+Complete module and independent cold-plate support path.
+
+00:04.800 --> 00:09.600
+External connections are isolated before carrier removal.
+
+00:09.600 --> 00:14.400
+The carrier lifts clear of the locating pins for service.
+
+00:14.400 --> 00:19.200
+The rail envelope, coolant routing and component access are reviewed.
+
+00:19.200 --> 00:24.000
+Coolant enters the cold plate while chip heat conducts through the TIM.
+
+00:24.000 --> 00:31.200
+Heat spreads through the plate, enters the liquid and leaves through the external loop.
+
+00:31.200 --> 00:34.000
+Calculated coolant-vector result for the assumed channel geometry.
+
+00:34.000 --> 00:41.100
+Calculated temperature field and normalized heat-flux directions. Physical validation is pending.
