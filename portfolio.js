@@ -1,4 +1,10 @@
 'use strict';
+const interviewMode = new URLSearchParams(window.location.search).get('view') === 'interview';
+if (interviewMode) {
+  document.body.classList.add('interview-mode');
+  document.title = 'Kudzai Dafana | Interview Portfolio';
+}
+
 const dialog = document.querySelector('#image-dialog');
 const image = document.querySelector('#dialog-image');
 const title = document.querySelector('#image-title');
@@ -8,7 +14,9 @@ const fullImage = document.querySelector('#full-image');
 const zoomButton = document.querySelector('#zoom-image');
 const imageStage = document.querySelector('.dialog-image-wrap');
 const imageResolution = document.querySelector('#image-resolution');
-const imageButtons = [...document.querySelectorAll('[data-image]')];
+const imageButtons = [...document.querySelectorAll('[data-image]')].filter(button =>
+  !interviewMode || button.closest('#featured-system, #grow-tray-project, #connector-project, #drone-workflow')
+);
 const keys = imageButtons.map(button => button.dataset.image);
 let current = 0;
 let lastFocused = null;

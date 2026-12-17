@@ -9,11 +9,20 @@ This package adds the **Serviceable Liquid-Cooled Connectivity Module** as the f
 3. Copy every extracted file and folder into the repository root and allow Windows to replace matching files.
 4. Do **not** delete or replace the hidden `.git` folder.
 5. Return to GitHub Desktop. Confirm the changed and new files.
-6. Use the summary `Replace GD&T poster with interactive CAD annotations`, commit to `main`, and click **Push origin**.
+6. Use the summary `Highlight the functional GD&T datum surfaces`, commit to `main`, and click **Push origin**.
 7. After GitHub Pages finishes deploying, refresh `https://kelvindafana-beep.github.io/` with `Ctrl+F5`.
 
 ## What was added
 
+- A focused interview view launched by the main **View featured project** button
+- An interview navigation sequence containing only the liquid-cooled module, Local Grown Salads/BOM work, Creo fixture work, and the drone-frame workflow
+- **Featured** placed before **Motion** in the full navigation
+- A downloadable one-page résumé in the hero and interview navigation
+- A concise Local Grown Salads BOM-control summary covering descriptions, quantities, and revision synchronization
+- The image viewer restricted to the four selected interview projects while interview view is active
+- Cyan, amber, and magenta SVG overlays identifying the exact proposed A, B, and C datum surfaces on the real SolidWorks assembly
+- Visible engineering reasons for the primary support plane, lateral locating face, and front stop face
+- Color-matched datum tags and leader lines that remain crisp at every screen resolution
 - A featured, image-led SolidWorks systems case study
 - A three-stage 1080p thermal-analysis video sequence placed at the top of the case study
 - Stage-by-stage text explaining the heat-transfer concept, CFD boundary conditions, calculated results, and convergence evidence
@@ -33,3 +42,7 @@ This package adds the **Serviceable Liquid-Cooled Connectivity Module** as the f
 - Full-resolution images in the existing image viewer
 
 All four embedded clips are silent and include on-screen engineering labels or adjacent explanatory text. The CFD values are calculated results for the documented assumed case, not physical test data.
+
+## Interview view
+
+Open `https://kelvindafana-beep.github.io/?view=interview` before sharing your screen. Use the header links from left to right as your presentation order. Select **Full portfolio** to restore the complete website.
