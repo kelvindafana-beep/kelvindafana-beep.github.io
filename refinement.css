@@ -35,13 +35,6 @@ dialog{border:1px solid #c7d4e0;border-radius:18px;width:min(1550px,calc(100% - 
 .hero-actions{flex-wrap:wrap;gap:14px 20px}
 .button-secondary{display:inline-flex;align-items:center;padding:11px 20px;border:1px solid #708ca3;border-radius:7px;color:#e5f3fa;background:transparent;font-size:14px;font-weight:700;text-decoration:none}
 .button-secondary:hover{border-color:#d2edf7;background:#ffffff0d;color:#fff}
-.interview-brief{display:grid;grid-template-columns:.95fr 1.05fr;gap:46px;align-items:center;margin:0 0 28px;padding:26px 30px;border:1px solid var(--line);border-radius:18px;background:#fff}
-.interview-brief h3{margin:4px 0 8px;font-size:25px;line-height:1.2;letter-spacing:-.025em}
-.interview-brief p:last-child{color:var(--muted);font-size:14px}
-.interview-brief dl{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:0}
-.interview-brief dl>div{padding-left:14px;border-left:2px solid #a7c5dc}
-.interview-brief dt{font-size:12px;font-weight:700;color:#294763;text-transform:uppercase;letter-spacing:.05em}
-.interview-brief dd{margin:5px 0 0;color:var(--muted);font-size:13px;line-height:1.45}
 body.interview-mode .full-nav{display:none}
 body.interview-mode .interview-nav{display:flex}
 body.interview-mode .motion-section{padding-bottom:58px}
@@ -68,4 +61,4 @@ body.interview-mode #manufacturing-projects,
 body.interview-mode #printing{padding-block:70px}
 body.interview-mode #manufacturing-projects #connector-project{margin-top:0;padding-top:0;border-top:0}
 body.interview-mode #printing #drone-workflow{margin-top:0}
-@media(max-width:800px){.button-secondary{padding:10px 16px}.hero-actions{gap:13px}.interview-nav{gap:19px!important}.interview-brief{grid-template-columns:1fr;gap:20px;padding:22px}.interview-brief dl{grid-template-columns:1fr}}
+@media(max-width:800px){.button-secondary{padding:10px 16px}.hero-actions{gap:13px}.interview-nav{gap:19px!important}}

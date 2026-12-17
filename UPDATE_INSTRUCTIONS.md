@@ -9,7 +9,7 @@ This package adds the **Serviceable Liquid-Cooled Connectivity Module** as the f
 3. Copy every extracted file and folder into the repository root and allow Windows to replace matching files.
 4. Do **not** delete or replace the hidden `.git` folder.
 5. Return to GitHub Desktop. Confirm the changed and new files.
-6. Use the summary `Highlight the functional GD&T datum surfaces`, commit to `main`, and click **Push origin**.
+6. Use the summary `Refine full-surface GD&T overlays`, commit to `main`, and click **Push origin**.
 7. After GitHub Pages finishes deploying, refresh `https://kelvindafana-beep.github.io/` with `Ctrl+F5`.
 
 ## What was added
@@ -18,9 +18,8 @@ This package adds the **Serviceable Liquid-Cooled Connectivity Module** as the f
 - An interview navigation sequence containing only the liquid-cooled module, Local Grown Salads/BOM work, Creo fixture work, and the drone-frame workflow
 - **Featured** placed before **Motion** in the full navigation
 - A downloadable one-page résumé in the hero and interview navigation
-- A concise Local Grown Salads BOM-control summary covering descriptions, quantities, and revision synchronization
 - The image viewer restricted to the four selected interview projects while interview view is active
-- Cyan, amber, and magenta SVG overlays identifying the exact proposed A, B, and C datum surfaces on the real SolidWorks assembly
+- Blue, amber, and green SVG overlays covering the complete proposed A, B, and C datum surfaces on the real SolidWorks assembly
 - Visible engineering reasons for the primary support plane, lateral locating face, and front stop face
 - Color-matched datum tags and leader lines that remain crisp at every screen resolution
 - A featured, image-led SolidWorks systems case study
