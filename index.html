@@ -145,30 +145,46 @@
       <section class="module-gdt" aria-labelledby="module-gdt-title">
         <div class="module-gdt-heading">
           <div><p class="project-label">Interactive interface review</p><h3 id="module-gdt-title">Function-based GD&amp;T on the actual CAD assembly</h3></div>
-          <p>The colored overlays identify the actual SolidWorks surfaces selected for the datum hierarchy. Each color is rendered by the webpage and connects the surface to its functional reason and proposed geometric controls.</p>
+          <p>Black-and-white leader arrows identify the actual SolidWorks surfaces selected for the datum hierarchy. Datums A, B, and C remain visible together, while the original CAD surfaces stay unobstructed.</p>
         </div>
 
         <div class="gdt-interface">
           <figure class="gdt-cad-figure">
             <div class="gdt-cad-stage">
-              <img src="assets/images/serviceable-module-assembly.webp" width="1359" height="1000" alt="SolidWorks assembly of the serviceable liquid-cooled module with interactive datum annotations" loading="lazy" decoding="async">
+              <img src="assets/images/serviceable-module-assembly.webp" width="1359" height="1000" alt="SolidWorks assembly of the serviceable liquid-cooled module with datum leader arrows" loading="lazy" decoding="async">
               <span class="gdt-view-label">Actual SolidWorks assembly</span>
-              <span class="gdt-view-help">Colors identify the selected surfaces</span>
-              <button class="gdt-hotspot gdt-hotspot-a" type="button" aria-label="Datum A, blue: complete coplanar rail support surfaces"><span class="gdt-datum-letter">A</span><span class="gdt-tooltip"><strong>Primary rail support plane</strong>Blue covers the visible coplanar rail contact surfaces. They establish module height and resist pitch and roll.</span></button>
-              <button class="gdt-hotspot gdt-hotspot-b" type="button" aria-label="Datum B, amber: complete side-rail locating face"><span class="gdt-datum-letter">B</span><span class="gdt-tooltip"><strong>Side-rail locating face</strong>Amber covers the vertical rail face that controls lateral location and side-to-side connector alignment.</span></button>
-              <button class="gdt-hotspot gdt-hotspot-c" type="button" aria-label="Datum C, green: complete front stop face"><span class="gdt-datum-letter">C</span><span class="gdt-tooltip"><strong>Front stop face</strong>Green covers the tertiary stop surface that fixes insertion depth and limits axial connector mismatch.</span></button>
-              <svg class="gdt-surface-map" viewBox="0 0 1359 1000" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
-                <g class="gdt-overlay-group gdt-overlay-a"><polygon class="gdt-datum-surface" points="648,675 1237,492 1247,507 666,706"></polygon><polygon class="gdt-datum-surface" points="382,529 850,343 870,353 402,545"></polygon><polyline class="gdt-datum-leader" points="755,638 820,638 900,598"></polyline></g>
-                <g class="gdt-overlay-group gdt-overlay-b"><polygon class="gdt-datum-surface" points="666,706 1247,507 1246,536 651,785"></polygon><polyline class="gdt-datum-leader" points="1190,678 1130,660 1090,620"></polyline></g>
-                <g class="gdt-overlay-group gdt-overlay-c"><path class="gdt-datum-surface" fill-rule="evenodd" clip-rule="evenodd" d="M330 505 L651 681 L651 785 L330 616 Z M444 603 L496 631 L496 682 L444 654 Z M526 644 L578 672 L578 725 L526 697 Z"></path><polyline class="gdt-datum-leader" points="293,606 340,606 410,600"></polyline></g>
+              <span class="gdt-view-help">A, B, and C shown together</span>
+              <svg class="gdt-pointer-map" viewBox="0 0 1359 1000" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="gdt-pointer-title gdt-pointer-description">
+                <title id="gdt-pointer-title">Datum leader arrows</title>
+                <desc id="gdt-pointer-description">Datum A points to the primary coplanar rail support surface, datum B points to the side-rail locating face, and datum C points to the front stop face.</desc>
+                <defs>
+                  <marker id="gdt-arrowhead" viewBox="0 0 18 18" refX="16" refY="9" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+                    <path d="M 0 0 L 18 9 L 0 18 z"></path>
+                  </marker>
+                </defs>
+                <g class="gdt-pointer gdt-pointer-a" aria-label="Datum A, primary coplanar rail support surface">
+                  <polyline class="gdt-pointer-halo" points="788,724 835,682 900,598"></polyline>
+                  <polyline class="gdt-pointer-line" points="788,724 835,682 900,598" marker-end="url(#gdt-arrowhead)"></polyline>
+                  <g class="gdt-pointer-label" transform="translate(730 700)"><rect width="58" height="48" rx="5"></rect><text x="29" y="33">A</text></g>
+                </g>
+                <g class="gdt-pointer gdt-pointer-b" aria-label="Datum B, side-rail locating face">
+                  <polyline class="gdt-pointer-halo" points="1185,724 1140,676 1090,620"></polyline>
+                  <polyline class="gdt-pointer-line" points="1185,724 1140,676 1090,620" marker-end="url(#gdt-arrowhead)"></polyline>
+                  <g class="gdt-pointer-label" transform="translate(1185 700)"><rect width="58" height="48" rx="5"></rect><text x="29" y="33">B</text></g>
+                </g>
+                <g class="gdt-pointer gdt-pointer-c" aria-label="Datum C, front stop face">
+                  <polyline class="gdt-pointer-halo" points="288,644 340,618 410,600"></polyline>
+                  <polyline class="gdt-pointer-line" points="288,644 340,618 410,600" marker-end="url(#gdt-arrowhead)"></polyline>
+                  <g class="gdt-pointer-label" transform="translate(230 620)"><rect width="58" height="48" rx="5"></rect><text x="29" y="33">C</text></g>
+                </g>
               </svg>
             </div>
-            <figcaption><span class="image-kind">Native SolidWorks model · web surface overlays</span>The blue, amber, and green regions cover the selected functional surfaces while preserving the original CAD image. <a href="assets/originals/serviceable-module-assembly.png" target="_blank" rel="noopener">Open original CAD image</a>.</figcaption>
+            <figcaption><span class="image-kind">Native SolidWorks model · web datum leaders</span>Permanent leader arrows point to all three functional datum surfaces without covering the CAD geometry. <a href="assets/originals/serviceable-module-assembly.png" target="_blank" rel="noopener">Open original CAD image</a>.</figcaption>
           </figure>
 
           <div class="gdt-control-panel">
             <div class="gdt-control-heading"><p class="stage-label">Datum strategy</p><h4>Why these surfaces were selected</h4><span>Function-based locating sequence</span></div>
-            <div class="gdt-datum-reasons" aria-label="Datum colors and functional reasons">
+            <div class="gdt-datum-reasons" aria-label="Datum functions and locating sequence">
               <article class="gdt-datum-reason gdt-reason-a"><span>A</span><div><strong>Primary support</strong><p>The coplanar rail contacts establish height first and constrain three degrees of freedom.</p></div></article>
               <article class="gdt-datum-reason gdt-reason-b"><span>B</span><div><strong>Lateral location</strong><p>The side-rail face removes side-to-side movement that can offset the connectors.</p></div></article>
               <article class="gdt-datum-reason gdt-reason-c"><span>C</span><div><strong>Insertion depth</strong><p>The front stop removes the final translation and controls axial connector engagement.</p></div></article>
