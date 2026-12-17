@@ -9,7 +9,7 @@ This package adds the **Serviceable Liquid-Cooled Connectivity Module** as the f
 3. Copy every extracted file and folder into the repository root and allow Windows to replace matching files.
 4. Do **not** delete or replace the hidden `.git` folder.
 5. Return to GitHub Desktop. Confirm the changed and new files.
-6. Use the summary `Replace GD&T shading with datum leader arrows`, commit to `main`, and click **Push origin**.
+6. Use the summary `Fix datum callouts and remove overview video`, commit to `main`, and click **Push origin**.
 7. After GitHub Pages finishes deploying, refresh `https://kelvindafana-beep.github.io/` with `Ctrl+F5`.
 
 ## What was added
@@ -28,7 +28,7 @@ This package adds the **Serviceable Liquid-Cooled Connectivity Module** as the f
 - A three-stage 1080p thermal-analysis video sequence placed at the top of the case study
 - Stage-by-stage text explaining the heat-transfer concept, CFD boundary conditions, calculated results, and convergence evidence
 - Reported values for the reviewed case: 41.94 °C chip maximum, 27.38 °C outlet coolant, 275.1 Pa pressure drop, and 49.68 W carried by the coolant
-- The original 41-second complete project overview, retained in an expandable section
+- The redundant 41-second complete project overview removed from the page
 - The unchanged SolidWorks assembly with browser-native datum A, B, and C annotations
 - Adjacent explanations for the primary support plane, side guide rail, and front stop face
 - HTML/CSS feature-control frames for mounting-pattern position, cold-plate interface flatness, and service-surface profile
@@ -42,7 +42,7 @@ This package adds the **Serviceable Liquid-Cooled Connectivity Module** as the f
 - Desktop and mobile responsive styling
 - Full-resolution images in the existing image viewer
 
-All four embedded clips are silent and include on-screen engineering labels or adjacent explanatory text. The CFD values are calculated results for the documented assumed case, not physical test data.
+All embedded clips are silent and include on-screen engineering labels or adjacent explanatory text. The CFD values are calculated results for the documented assumed case, not physical test data.
 
 ## Interview view
 

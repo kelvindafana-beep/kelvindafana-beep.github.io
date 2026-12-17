@@ -174,14 +174,14 @@
   background:#eef1f5;
 }
 .gdt-cad-stage>img{display:block;width:100%;height:100%;object-fit:contain}
-.gdt-pointer-map{position:absolute;inset:0;z-index:3;width:100%;height:100%;pointer-events:none}
+.gdt-pointer-map{position:absolute;inset:0;z-index:5;display:block;width:100%;height:100%;pointer-events:none}
 .gdt-pointer-map marker path{fill:#101010}
 .gdt-pointer-halo,.gdt-pointer-line{fill:none;stroke-linecap:round;stroke-linejoin:round}
 .gdt-pointer-halo{stroke:rgba(255,255,255,.96);stroke-width:10}
 .gdt-pointer-line{stroke:#101010;stroke-width:3.5}
 .gdt-pointer-label{filter:drop-shadow(0 2px 3px rgba(0,0,0,.35))}
 .gdt-pointer-label rect{fill:#fff;stroke:#101010;stroke-width:3}
-.gdt-pointer-label text{fill:#101010;font:800 30px/1 Arial,sans-serif;text-anchor:middle}
+.gdt-pointer-label text{font-family:Arial,sans-serif}
 .gdt-view-label,.gdt-view-help{
   position:absolute;
   top:14px;

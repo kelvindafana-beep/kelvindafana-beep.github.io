@@ -12,7 +12,7 @@
 <script src="gallery-data.js?v=11" defer></script>
 <script src="featured-gallery-data.js?v=3" defer></script>
 <script src="portfolio.js?v=12" defer></script>
-<link rel="stylesheet" href="featured.css?v=6">
+<link rel="stylesheet" href="featured.css?v=7">
 <link rel="preload" href="assets/fonts/portfolio-regular.woff" as="font" type="font/woff" crossorigin="anonymous"><link rel="stylesheet" href="refinement.css?v=11"><link rel="stylesheet" href="monochrome.css?v=10"><link rel="preload" href="assets/images/kudzai-dafana-portrait.webp" as="image"></head>
 <body>
 <a class="skip-link" href="#main">Skip to portfolio</a>
@@ -100,15 +100,6 @@
           </li>
         </ol>
 
-        <details class="module-overview-video"><summary>View the 41-second complete project overview</summary><div class="module-video-block">
-          <div class="module-video-stage">
-            <video controls playsinline preload="metadata" poster="assets/images/serviceable-module-assembly.webp" aria-label="Serviceable liquid-cooled module complete project overview">
-              <source src="assets/videos/serviceable-module-walkthrough.mp4" type="video/mp4">
-              <track kind="captions" src="assets/videos/serviceable-module-walkthrough.vtt" srclang="en" label="English" default>
-            </video>
-          </div>
-          <div class="module-video-copy"><p class="project-label">Complete project overview · 0:41</p><h3>Architecture, service sequence &amp; thermal path</h3><p>A concise record of the SolidWorks architecture, defined service sequence, connector-clearance study, and calculated thermal result frames.</p><a class="video-download" href="assets/videos/serviceable-module-walkthrough.mp4" download>Download overview</a></div>
-        </div></details>
       </section>
 
       <div class="module-overview">
@@ -154,28 +145,45 @@
               <img src="assets/images/serviceable-module-assembly.webp" width="1359" height="1000" alt="SolidWorks assembly of the serviceable liquid-cooled module with datum leader arrows" loading="lazy" decoding="async">
               <span class="gdt-view-label">Actual SolidWorks assembly</span>
               <span class="gdt-view-help">A, B, and C shown together</span>
-              <svg class="gdt-pointer-map" viewBox="0 0 1359 1000" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="gdt-pointer-title gdt-pointer-description">
+              <svg class="gdt-pointer-map" viewBox="0 0 1359 1000" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="gdt-pointer-title gdt-pointer-description" style="position:absolute;inset:0;z-index:5;display:block;width:100%;height:100%;overflow:hidden;pointer-events:none">
                 <title id="gdt-pointer-title">Datum leader arrows</title>
-                <desc id="gdt-pointer-description">Datum A points to the primary coplanar rail support surface, datum B points to the side-rail locating face, and datum C points to the front stop face.</desc>
+                <desc id="gdt-pointer-description">Datum A points to both coplanar rail support surfaces and explains that they establish height and resist pitch and roll. Datum B points to the side-rail locating face and explains that it controls lateral connector alignment. Datum C points to the front stop and explains that it controls insertion depth and axial connector engagement.</desc>
                 <defs>
                   <marker id="gdt-arrowhead" viewBox="0 0 18 18" refX="16" refY="9" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
-                    <path d="M 0 0 L 18 9 L 0 18 z"></path>
+                    <path d="M 0 0 L 18 9 L 0 18 z" style="fill:#111"></path>
                   </marker>
                 </defs>
                 <g class="gdt-pointer gdt-pointer-a" aria-label="Datum A, primary coplanar rail support surface">
-                  <polyline class="gdt-pointer-halo" points="788,724 835,682 900,598"></polyline>
-                  <polyline class="gdt-pointer-line" points="788,724 835,682 900,598" marker-end="url(#gdt-arrowhead)"></polyline>
-                  <g class="gdt-pointer-label" transform="translate(730 700)"><rect width="58" height="48" rx="5"></rect><text x="29" y="33">A</text></g>
+                  <polyline points="810,780 835,690 900,598" style="fill:none;stroke:#fff;stroke-width:12;stroke-linecap:round;stroke-linejoin:round"></polyline>
+                  <polyline points="810,780 835,690 900,598" marker-end="url(#gdt-arrowhead)" style="fill:none;stroke:#111;stroke-width:4;stroke-linecap:round;stroke-linejoin:round"></polyline>
+                  <polyline points="560,780 585,640 600,450" style="fill:none;stroke:#fff;stroke-width:12;stroke-linecap:round;stroke-linejoin:round"></polyline>
+                  <polyline points="560,780 585,640 600,450" marker-end="url(#gdt-arrowhead)" style="fill:none;stroke:#111;stroke-width:4;stroke-linecap:round;stroke-linejoin:round"></polyline>
+                  <g class="gdt-pointer-label" transform="translate(500 780)">
+                    <rect width="380" height="96" rx="7" style="fill:#fff;stroke:#111;stroke-width:3"></rect>
+                    <text x="18" y="31" style="fill:#111;font-family:Arial,sans-serif;font-size:24px;font-weight:800;text-anchor:start">A · PRIMARY SUPPORT</text>
+                    <text x="18" y="59" style="fill:#111;font-family:Arial,sans-serif;font-size:18px;font-weight:700;text-anchor:start">Coplanar rails establish height</text>
+                    <text x="18" y="82" style="fill:#333;font-family:Arial,sans-serif;font-size:16px;font-weight:500;text-anchor:start">Resists pitch and roll</text>
+                  </g>
                 </g>
                 <g class="gdt-pointer gdt-pointer-b" aria-label="Datum B, side-rail locating face">
-                  <polyline class="gdt-pointer-halo" points="1185,724 1140,676 1090,620"></polyline>
-                  <polyline class="gdt-pointer-line" points="1185,724 1140,676 1090,620" marker-end="url(#gdt-arrowhead)"></polyline>
-                  <g class="gdt-pointer-label" transform="translate(1185 700)"><rect width="58" height="48" rx="5"></rect><text x="29" y="33">B</text></g>
+                  <polyline points="1100,710 1100,665 1090,620" style="fill:none;stroke:#fff;stroke-width:12;stroke-linecap:round;stroke-linejoin:round"></polyline>
+                  <polyline points="1100,710 1100,665 1090,620" marker-end="url(#gdt-arrowhead)" style="fill:none;stroke:#111;stroke-width:4;stroke-linecap:round;stroke-linejoin:round"></polyline>
+                  <g class="gdt-pointer-label" transform="translate(1000 710)">
+                    <rect width="320" height="96" rx="7" style="fill:#fff;stroke:#111;stroke-width:3"></rect>
+                    <text x="18" y="31" style="fill:#111;font-family:Arial,sans-serif;font-size:24px;font-weight:800;text-anchor:start">B · LATERAL LOCATION</text>
+                    <text x="18" y="59" style="fill:#111;font-family:Arial,sans-serif;font-size:17px;font-weight:700;text-anchor:start">Controls left–right position</text>
+                    <text x="18" y="82" style="fill:#333;font-family:Arial,sans-serif;font-size:16px;font-weight:500;text-anchor:start">Protects connector alignment</text>
+                  </g>
                 </g>
                 <g class="gdt-pointer gdt-pointer-c" aria-label="Datum C, front stop face">
-                  <polyline class="gdt-pointer-halo" points="288,644 340,618 410,600"></polyline>
-                  <polyline class="gdt-pointer-line" points="288,644 340,618 410,600" marker-end="url(#gdt-arrowhead)"></polyline>
-                  <g class="gdt-pointer-label" transform="translate(230 620)"><rect width="58" height="48" rx="5"></rect><text x="29" y="33">C</text></g>
+                  <polyline points="340,710 380,650 410,600" style="fill:none;stroke:#fff;stroke-width:12;stroke-linecap:round;stroke-linejoin:round"></polyline>
+                  <polyline points="340,710 380,650 410,600" marker-end="url(#gdt-arrowhead)" style="fill:none;stroke:#111;stroke-width:4;stroke-linecap:round;stroke-linejoin:round"></polyline>
+                  <g class="gdt-pointer-label" transform="translate(40 710)">
+                    <rect width="330" height="96" rx="7" style="fill:#fff;stroke:#111;stroke-width:3"></rect>
+                    <text x="18" y="31" style="fill:#111;font-family:Arial,sans-serif;font-size:24px;font-weight:800;text-anchor:start">C · INSERTION STOP</text>
+                    <text x="18" y="59" style="fill:#111;font-family:Arial,sans-serif;font-size:18px;font-weight:700;text-anchor:start">Sets insertion depth</text>
+                    <text x="18" y="82" style="fill:#333;font-family:Arial,sans-serif;font-size:16px;font-weight:500;text-anchor:start">Controls axial connector engagement</text>
+                  </g>
                 </g>
               </svg>
             </div>
